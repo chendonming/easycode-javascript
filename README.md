@@ -1,3 +1,5 @@
+
+
 # EasyCode For JavaScript
 
 # Feature
@@ -17,7 +19,7 @@ yarn
 
 - 运行
 ```
-yarn electron-serve
+yarn electron:serve
 ```
 
 # ProductionEnvironment
